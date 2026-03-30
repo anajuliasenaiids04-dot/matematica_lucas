@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERCADO MINEIRO - Calculadora</title>
+    <link rel="stylesheet" href="styles/estilo.css">
+</head>
+<body>
+    
+    <section class="card">
+        <h2>Calculadora de Vendas</h2>
+        <form id="calc-form">
+            <div class="input-group">
+                <label for="preco">Preço do Produto (R$)</label>
+                <input type="number" id="preco" step="0.01" placeholder="Ex: 150.00">
+            </div>
+
+            <div class="input-group">
+                <label for="desconto">Desconto Adicional (R$)</label>
+                <input type="number" id="desconto" step="0.01" placeholder="Ex: 10.00 (Opcional)">
+            </div>
+
+            <div class="input-group">
+                <label for="taxa">Taxa do Site (%)</label>
+                <input type="number" id="taxa" step="0.5" placeholder="Ex: 12">
+            </div>
+
+            <button type="button" onclick="calcular()">Calcular lucro</button>
+        </form>
+
+        <section id="resultado" class="hidden">
+            <p>Valor da Taxa: R$ <span id="out-taxa"></span></p>
+            <p>Lucro Final (Arredondado): <strong id="out-lucro"></strong></p>
+        </section>
+    </section>
+
+    <script src="scripts/index.js"></script>
+</body>
+</html>
